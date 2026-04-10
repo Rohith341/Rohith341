@@ -1,111 +1,95 @@
 <h1 align="center">Hi 👋, I'm Rohith Saindla</h1>
-<h3 align="center">🚀 Tech Enthusiast | AI & Full Stack Developer</h3>
+<h3 align="center">🚀 Software Developer | AI & Full Stack Enthusiast</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=500&lines=AI+Developer;Full+Stack+Engineer;Computer+Vision+Enthusiast;Building+Real+World+Projects" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=450&lines=Software+Developer;AI+%7C+Full+Stack;Problem+Solver;Always+Learning" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Rohith341&label=Profile+Views&color=0e75b6&style=flat" />
 </p>
 
 ---
 
 ## 💫 About Me
 
-* 🎓 Computer Science Student
-* 💡 Passionate about **AI, Computer Vision & Backend Development**
-* 🚀 Built multiple real-world projects solving practical problems
-* 🔍 Exploring scalable systems and intelligent applications
+<p align="center">
+🎓 Computer Science Student (CGPA: 8.53) <br>
+💡 Strong foundation in Data Structures & Algorithms <br>
+⚡ Passionate about AI, Backend Systems & Scalable Applications <br>
+🚀 Focused on building efficient and real-world solutions  
+</p>
 
 ---
 
 ## 🛠️ Tech Stack
 
-* 💻 **Languages:** Python, Java, JavaScript, TypeScript
-* 🌐 **Web:** FastAPI, Streamlit, Node.js
-* 🗄️ **Database:** MongoDB
-* 🤖 **AI/ML:** OpenCV, MediaPipe, LSTM
-* 🔗 **Other:** Blockchain, IPFS
+<p align="center">
+
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/OpenCV-Black?style=for-the-badge&logo=opencv&logoColor=white"/>
+<img src="https://img.shields.io/badge/MediaPipe-Blue?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LSTM-FF6F00?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white"/>
+
+</p>
 
 ---
 
-## 🚀 Featured Projects
+## 🧠 Core Domains
 
-### 🧠 ShelfNet
-
-AI-based system to predict fruit & vegetable shelf life using LSTM and IoT sensor data.
-
-* 📊 Real-time prediction based on temperature & humidity
-* 🤖 Time series modeling with deep learning
-* 🌍 Designed for smart retail & agriculture
-
----
-
-### 🏋️ AI Exercise Tracker
-
-Real-time fitness tracking using computer vision.
-
-* 🎥 Pose detection using MediaPipe & OpenCV
-* 🔢 Counts reps & corrects posture
-* ⚡ Built with FastAPI + Streamlit
-
----
-
-### 🔐 Blockchain File Sharing System
-
-Secure decentralized file sharing system.
-
-* 🔒 AES encryption for data security
-* 📦 Files stored using IPFS
-* ⛓️ Blockchain ensures data integrity
-
----
-
-### 🎥 Webcam Motion Recorder
-
-Python-based motion detection system.
-
-* 📹 Detects motion via webcam
-* 🎬 Records only important events
-* ☁️ Uploads clips to Google Drive
-
----
-
-### 🌾 AgriConnect
-
-Smart agriculture platform (TypeScript-based).
-
-* 🌱 Helps farmers with data-driven insights
-* 📊 Improves productivity and monitoring
-
----
-
-### 📰 Fake News Detection
-
-Machine learning model to classify fake vs real news.
-
-* 🧠 NLP-based classification
-* 📊 Trained on real-world datasets
+<p align="center">
+📌 Data Structures & Algorithms <br>
+📌 Object-Oriented Programming <br>
+📌 Full Stack Development (MERN) <br>
+📌 Artificial Intelligence & Machine Learning <br>
+📌 Computer Networks & Operating Systems  
+</p>
 
 ---
 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Rohith341&show_icons=true&theme=tokyonight" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Rohith341&theme=tokyonight" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Rohith341&show_icons=true&theme=tokyonight&cache_seconds=1800"/>
+  <img height="160em" src="https://streak-stats.demolab.com?user=Rohith341&theme=tokyonight"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohith341&layout=compact&theme=tokyonight" />
+  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rohith341&layout=compact&theme=tokyonight"/>
+</p>
+
+
+---
+
+## 📫 Connect
+
+<p align="center">
+<a href="[YOUR_LINKEDIN](https://www.linkedin.com/in/rohith-saindla/)">
+<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+</a>
+
+<a href="mailto:rohithsaindla11@gmail.com">
+<img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"/>
+</a>
 </p>
 
 ---
 
-## 📫 Connect With Me
-
-* 🔗 LinkedIn: https://www.linkedin.com/in/rohith-saindla/
-* 📧 Email: rohithsaindla1@gmail.com
-
----
-
-## ⚡ Fun Fact
-
-💡 I enjoy turning ideas into real-world applications using AI & code.
+⭐ <i>"Striving to build scalable, efficient, and impactful software solutions."</i>
