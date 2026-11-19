@@ -60,6 +60,7 @@
 📌 Full Stack Development (MERN) <br>
 📌 Artificial Intelligence & Machine Learning <br>
 📌 Computer Networks & Operating Systems  
+📌 Agentic Ai- RAG,LLM
 </p>
 
 ---
